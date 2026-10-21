@@ -7,18 +7,18 @@
 window.MAINTENANCE_CONFIG = {
 
   // Browser tab title
-  pageTitle: "RCAC — Scheduled Maintenance",
+  pageTitle: "RCAC — Unscheduled Outage",
 
   // Main heading displayed on the page
-  heading: "Scheduled Maintenance",
+  heading: "Unscheduled Outage",
 
   // Short message below the heading (plain text)
-  message: "We are currently performing scheduled maintenance on RCAC systems. We apologize for any inconvenience.",
+  message: "RCAC systems are currently down.  We apologize for any inconvenience.",
 
   // Downtime window — use plain English dates and times
   // Format: "Month Day, Year H:MM AM/PM"  (12-hour clock, no seconds needed)
-  downtimeStart: "August 15, 2026 6:00 AM",
-  downtimeEnd: "August 18, 2026 5:00 PM",
+  downtimeStart: "October 21, 2026 4:00 PM",
+  downtimeEnd: "October 23, 2026 5:00 PM",
 
   // Timezone offset from UTC — used for live countdown accuracy
   // Eastern Daylight Time (EDT, Apr–Oct): "-0400"
@@ -26,7 +26,7 @@ window.MAINTENANCE_CONFIG = {
   downtimeTimezoneOffset: "-0400",
 
   // News/announcement section
-  newsTitle: "Maintenance Announcement",
+  newsTitle: "Unscheduled outage announcement",
   // newsBody supports basic HTML (bold, lists, links, paragraphs)
   newsBody: `<p><strong>What will be unavailable:</strong></p>
 <ul>
