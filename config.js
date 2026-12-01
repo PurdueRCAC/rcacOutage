@@ -17,8 +17,8 @@ window.MAINTENANCE_CONFIG = {
 
   // Downtime window — use plain English dates and times
   // Format: "Month Day, Year H:MM AM/PM"  (12-hour clock, no seconds needed)
-  downtimeStart: "October 21, 2026 4:00 PM",
-  downtimeEnd: "October 23, 2026 5:00 PM",
+  downtimeStart: "December 04, 2026 4:00 PM",
+  downtimeEnd: "December 06, 2026 8:00 PM",
 
   // Timezone offset from UTC — used for live countdown accuracy
   // Eastern Daylight Time (EDT, Apr–Oct): "-0400"
