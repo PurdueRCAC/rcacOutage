@@ -30,7 +30,7 @@ window.MAINTENANCE_CONFIG = {
   // newsBody supports basic HTML (bold, lists, links, paragraphs)
   newsBody: `<p><strong>What will be unavailable:</strong></p>
 <ul>
-  <li>All Computing Clusters (Bell, Negishi, Gautschi, Scholar, Rowdy, Gilbreth, Hammer, Anvil)</li>
+  <li>All Computing Clusters (Negishi, Gautschi, Scholar, Rowdy, Gilbreth, Hammer, Anvil)</li>
   <li>All Data Storage Systems (Data Depot, Fortress, Anvil Ceph storage, scratch and home storage, Research Network)</li>
   <li>Gateway services (Hubzero, GenAI Studio, Anvil GPT)</li>
   <li>Access to login nodes, storage systems, and web portals</li>
